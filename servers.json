@@ -1,0 +1,34 @@
+[
+    {
+        "logo": "moscow",
+        "id": "1",
+        "status": "",
+        "online": "0",
+        "maxonline": "100",
+        "color": "00BFFF",
+        "x2": "false",
+        "key": "1424",
+        "name": "STORM RUSSIA",
+        "firstname": "STORM",
+        "secondname": "RUSSIA",
+        "url": "188.127.241.8",
+        "ip": "188.127.241.8",
+        "port": "1413"
+    },
+    {
+        "logo": "moscow",
+        "id": "2",
+        "status": "",
+        "online": "0",
+        "maxonline": "100",
+        "color": "00BFFF",
+        "x2": "false",
+        "key": "",
+        "name": "VYRIZ STUDIO TEST",
+        "firstname": "СКОРО НОВЫЙ СЕРВЕР",
+        "secondname": "TEST",
+        "url": "54.38.117.77",
+        "ip": "54.38.117.77",
+        "port": "1185"
+    }
+]
